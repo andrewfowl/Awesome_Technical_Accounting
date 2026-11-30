@@ -279,6 +279,7 @@ In-depth interpretive guides from national and mid-tier accounting firms. Links 
 
 ## Newsletters & Blogs
 - [Accounting Accidentally](https://www.accountingaccidentally.com/) - Ken Boyd, author of several "For Dummies" accounting titles, explains core accounting concepts and the CPA exam for students and professionals.
+- [Agents Finance](https://agentsfinance.io/ai-agents-for-accounting/) - Bilingual (English/Spanish) guides and documented cases of AI agents in bookkeeping, reconciliations and the month-end close, each with its source, evidence level and the controls that stay with people.
 - [Deep Quarry](https://deepquarry.substack.com/) - Olga Usvyatsky uses data to uncover trends in financial disclosure and reporting, from SEC comment letters to restatement red flags.
 - [The Dig](https://thedig.substack.com/) - Investigative journalist Francine McKenna digs into accounting, auditing, and governance issues at public and pre-IPO companies.
 - [FinAcco Insights](https://finacco.org/insights/) - Technical accounting articles on revenue, leases, financial instruments, crypto, and valuation from a specialist advisory firm.
