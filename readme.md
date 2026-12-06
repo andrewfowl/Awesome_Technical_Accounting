@@ -293,6 +293,7 @@ In-depth interpretive guides from national and mid-tier accounting firms. Links 
 - [Jason Staats](https://www.jasononfirms.com/) - CPA Jason Staats on running modern accounting firms, covering practice management, accounting technology, and AI tooling.
 
 ## Data
+- [AllRatesToday Central Bank Rates API](https://allratestoday.com/central-bank-rates-api/) - Official exchange rates from 141 central banks and 68 tax and customs authorities, for foreign currency translation under ASC 830 and IAS 21 (free API key required).
 - [Estimated Normal Useful Life Study by ASA – Machinery & Technical Specialties Committee](https://www.appraisers.org/docs/default-source/16---member-resources/mtsc-normal-useful-life-study-update-2024.pdf?sfvrsn=2c943b33_1) - Estimated Normal Useful Lives for Machinery and Equipment
 - [synthetic cfo public sample](https://huggingface.co/datasets/syntheticcfo/synthetic-cfo-sample) - A synthetic SAP ECC fiscal year of purchase-to-pay, order-to-cash and tax tables with a labelled answer key of fraud records, free for non-commercial research.
 
