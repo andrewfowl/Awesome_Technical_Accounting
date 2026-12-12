@@ -295,6 +295,7 @@ In-depth interpretive guides from national and mid-tier accounting firms. Links 
 ## Data
 - [Estimated Normal Useful Life Study by ASA – Machinery & Technical Specialties Committee](https://www.appraisers.org/docs/default-source/16---member-resources/mtsc-normal-useful-life-study-update-2024.pdf?sfvrsn=2c943b33_1) - Estimated Normal Useful Lives for Machinery and Equipment
 - [synthetic cfo public sample](https://huggingface.co/datasets/syntheticcfo/synthetic-cfo-sample) - A synthetic SAP ECC fiscal year of purchase-to-pay, order-to-cash and tax tables with a labelled answer key of fraud records, free for non-commercial research.
+- [Australian Xero, MYOB & Cin7 AI Invoice & GST Validation Benchmark (2026)](https://theaiconsultancy.com.au/xero-myob-cin7-ai-invoice-gst-benchmark-australia/) - Open CC-BY-4.0 synthetic 24-fixture Australian tax-invoice and PO test suite (mixed GST/GST-free lines, ATO Modulus-89 ABN checksums, s 29-70 A$82.50 and A$1,000 thresholds, GSTR 2000/17 rounding drift, duplicate normalisation, and 100%-GST import entries) paired with a browser-side deterministic validator.
 
 
 ## Contributing
